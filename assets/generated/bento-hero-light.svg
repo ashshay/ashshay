@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img" aria-label="ashshay · 兴趣使然的土木工程师 · 917 Stars">
+  <defs>
+    <linearGradient id="heroWash-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1394F2" stop-opacity="0.11"/>
+      <stop offset="52%" stop-color="#5B4FD9" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#E6454E" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="goalGrad-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1394F2"/>
+      <stop offset="52%" stop-color="#E6454E"/>
+      <stop offset="100%" stop-color="#5B4FD9"/>
+    </linearGradient>
+    <clipPath id="heroLeftClip-light">
+      <rect x="0.5" y="0.5" width="559" height="167" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <!-- Left Bento Tile: Identity & Bilingual Bio -->
+  <rect x="0.5" y="0.5" width="559" height="167" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <g clip-path="url(#heroLeftClip-light)">
+    <rect x="0" y="0" width="560" height="168" fill="url(#heroWash-light)"/>
+    <circle cx="515" cy="24" r="96" fill="#1394F2" fill-opacity="0.09"/>
+    <circle cx="445" cy="162" r="78" fill="#5B4FD9" fill-opacity="0.08"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#64748b">
+    <text x="28" y="34">// github.com/ashshay</text>
+  </g>
+  <rect x="404" y="18" width="130" height="24" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="418" cy="30" r="4" fill="#22c55e"/>
+  <text x="428" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#475569">Flutter · prism_ui</text>
+
+  <text x="28" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#0f172a">ashshay</text>
+
+  <text x="28" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="600" fill="#0f172a">兴趣使然的土木工程师</text>
+  <text x="28" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#475569">A civil engineer coding for fun.</text>
+
+  <!-- Right Bento Tile: Total Stars Milestone -->
+  <rect x="574.5" y="0.5" width="325" height="167" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="599" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#64748b">TOTAL STARS</text>
+  <text x="875" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#475569">20 forks · 65 followers</text>
+
+  <text x="599" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="50" font-weight="700" letter-spacing="-1.5" fill="#0f172a">917</text>
+  <text x="875" y="88" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#0969da">距 1,000 ★ 仅差 83</text>
+
+  <rect x="599" y="116" width="276" height="10" rx="5" fill="#e2e8f0"/>
+  <rect x="599" y="116" width="253.1" height="10" rx="5" fill="url(#goalGrad-light)"/>
+  <text x="599" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#475569">91.7% to 1,000 stars</text>
+  <text x="875" y="145" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#64748b">5 public repos</text>
+</svg>

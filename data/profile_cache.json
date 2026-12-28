@@ -1,0 +1,3167 @@
+{
+  "total_stars": 917,
+  "total_forks": 20,
+  "max_streak": 13,
+  "active_streak": 10,
+  "lang_totals": {
+    "Dart": 17366670,
+    "Kotlin": 223819,
+    "C++": 65295,
+    "GLSL": 133001,
+    "Swift": 78553,
+    "CMake": 28556,
+    "Python": 39892,
+    "C": 6952,
+    "Ruby": 3423,
+    "Objective-C": 77,
+    "YARA": 3641
+  },
+  "repos": {
+    "TiebaFrosted": {
+      "stars": 511,
+      "forks": 14,
+      "issues": 10,
+      "license": "GPL-3.0",
+      "desc": "贴吧客户端，prism_ui 液态玻璃设计语言，Flutter 实现。TiebaLite 的 Flutter 重写版。",
+      "homepage": "https://ashshay.github.io/TiebaFrosted/",
+      "language": "Dart",
+      "pushed_at": "2026-12-28T13:30:04Z",
+      "latest_release": "v2.0.4",
+      "latest_release_date": "2026-12-28",
+      "latest_tag": "v2.0.4",
+      "languages": {
+        "Dart": 5257776,
+        "Kotlin": 58894,
+        "C++": 37857,
+        "GLSL": 33077,
+        "Swift": 28672,
+        "CMake": 16501,
+        "Python": 4032,
+        "C": 2273,
+        "Ruby": 852,
+        "Objective-C": 38
+      }
+    },
+    "hobo": {
+      "stars": 308,
+      "forks": 6,
+      "issues": 6,
+      "license": "GPL-3.0",
+      "desc": "Hobo — 微博客户端，prism_ui 设计语言，Flutter 实现",
+      "homepage": "https://ashshay.github.io/hobo/",
+      "language": "Dart",
+      "pushed_at": "2026-12-28T09:58:53Z",
+      "latest_release": "v2.1.1",
+      "latest_release_date": "2026-12-28",
+      "latest_tag": "v2.1.1",
+      "languages": {
+        "Dart": 5186956,
+        "Kotlin": 124686,
+        "Swift": 44917,
+        "GLSL": 33770,
+        "C++": 9344,
+        "Python": 7534,
+        "CMake": 4085,
+        "C": 1601,
+        "Ruby": 867,
+        "Objective-C": 39
+      }
+    },
+    "bifu": {
+      "stars": 94,
+      "forks": 0,
+      "issues": 2,
+      "license": "AGPL-3.0",
+      "desc": "Bifu — 基于 Zhihu++ 协议与 prism_ui 设计语言的 Flutter 知乎客户端",
+      "homepage": "https://ashshay.github.io/bifu/",
+      "language": "Dart",
+      "pushed_at": "2026-12-25T14:07:54Z",
+      "latest_release": "v2.0.0",
+      "latest_release_date": "2026-12-25",
+      "latest_tag": "v2.0.0",
+      "languages": {
+        "Dart": 3283391,
+        "GLSL": 33077,
+        "Kotlin": 32120,
+        "C++": 9047,
+        "CMake": 3985,
+        "Swift": 2482,
+        "Python": 1822,
+        "C": 1539,
+        "Ruby": 852
+      }
+    },
+    "Fotext": {
+      "stars": 3,
+      "forks": 0,
+      "issues": 0,
+      "license": null,
+      "desc": "Fotext — 长篇 AI 写作与阅读客户端（Flutter）",
+      "homepage": null,
+      "language": "Dart",
+      "pushed_at": "2026-12-19T15:25:51Z",
+      "latest_release": "v0.3.0",
+      "latest_release_date": "2026-12-19",
+      "latest_tag": "v0.3.0",
+      "languages": {
+        "Dart": 3638547,
+        "GLSL": 33077,
+        "C++": 9047,
+        "Kotlin": 8119,
+        "CMake": 3985,
+        "Swift": 2482,
+        "C": 1539,
+        "Ruby": 852
+      }
+    },
+    "tubatoolsPlugin": {
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "license": null,
+      "desc": "这是图吧工具箱winui3的社区工具存储库。",
+      "homepage": null,
+      "language": null,
+      "pushed_at": "2026-08-30T14:49:48Z",
+      "latest_release": null,
+      "latest_release_date": null,
+      "latest_tag": null,
+      "languages": {
+        "Python": 26504,
+        "YARA": 3641
+      }
+    }
+  },
+  "contributions": {
+    "totalCommitContributions": 152,
+    "restrictedContributionsCount": 0,
+    "totalPullRequestContributions": 2,
+    "totalIssueContributions": 0,
+    "totalRepositoryContributions": 5,
+    "contributionCalendar": {
+      "totalContributions": 159,
+      "weeks": [
+        {
+          "contributionDays": [
+            {
+              "date": "2025-12-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2025-12-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2025-12-30",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2025-12-31",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-01-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-01-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-01-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-21",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-22",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-23",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-24",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-01-25",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-26",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-27",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-30",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-01-31",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-02-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-02-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-02-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-21",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-02-22",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-23",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-24",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-25",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-26",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-27",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-02-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-03-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-03-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-03-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-21",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-03-22",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-23",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-24",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-25",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-26",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-27",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-03-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-30",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-03-31",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-04-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-04-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-04-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-21",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-22",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-23",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-24",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-25",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-04-26",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-27",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-04-30",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-05-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-05-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-05-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-21",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-22",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-23",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-05-24",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-25",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-26",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-27",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-05-30",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-05-31",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-06-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-06-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-06-21",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-22",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-23",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-24",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-25",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-26",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-27",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-06-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-06-30",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-07-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-07-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-07-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-21",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-22",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-23",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-24",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-25",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-07-26",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-27",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-30",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-07-31",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-08-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-08-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-08-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-21",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-22",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-08-23",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-24",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-25",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-26",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-27",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-08-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-08-30",
+              "contributionCount": 4,
+              "contributionLevel": "SECOND_QUARTILE"
+            },
+            {
+              "date": "2026-08-31",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-09-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-09-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-09-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-21",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-22",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-23",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-24",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-25",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-26",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-09-27",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-09-30",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-10-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-10-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-10-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-21",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-22",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-23",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-24",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-10-25",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-26",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-27",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-28",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-30",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-10-31",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-01",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-02",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-03",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-05",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-06",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-07",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-08",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-09",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-10",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-13",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-14",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-15",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-17",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-19",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-20",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-11-21",
+              "contributionCount": 20,
+              "contributionLevel": "FOURTH_QUARTILE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-22",
+              "contributionCount": 21,
+              "contributionLevel": "FOURTH_QUARTILE"
+            },
+            {
+              "date": "2026-11-23",
+              "contributionCount": 5,
+              "contributionLevel": "SECOND_QUARTILE"
+            },
+            {
+              "date": "2026-11-24",
+              "contributionCount": 7,
+              "contributionLevel": "SECOND_QUARTILE"
+            },
+            {
+              "date": "2026-11-25",
+              "contributionCount": 2,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-11-26",
+              "contributionCount": 6,
+              "contributionLevel": "SECOND_QUARTILE"
+            },
+            {
+              "date": "2026-11-27",
+              "contributionCount": 3,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-11-28",
+              "contributionCount": 3,
+              "contributionLevel": "FIRST_QUARTILE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-29",
+              "contributionCount": 9,
+              "contributionLevel": "THIRD_QUARTILE"
+            },
+            {
+              "date": "2026-11-30",
+              "contributionCount": 3,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-01",
+              "contributionCount": 3,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-02",
+              "contributionCount": 7,
+              "contributionLevel": "SECOND_QUARTILE"
+            },
+            {
+              "date": "2026-12-03",
+              "contributionCount": 1,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-04",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-12-05",
+              "contributionCount": 2,
+              "contributionLevel": "FIRST_QUARTILE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-12-06",
+              "contributionCount": 7,
+              "contributionLevel": "SECOND_QUARTILE"
+            },
+            {
+              "date": "2026-12-07",
+              "contributionCount": 2,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-08",
+              "contributionCount": 1,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-09",
+              "contributionCount": 2,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-10",
+              "contributionCount": 3,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-11",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-12-12",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-12-13",
+              "contributionCount": 3,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-14",
+              "contributionCount": 5,
+              "contributionLevel": "SECOND_QUARTILE"
+            },
+            {
+              "date": "2026-12-15",
+              "contributionCount": 2,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-16",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-12-17",
+              "contributionCount": 2,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-18",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
+            },
+            {
+              "date": "2026-12-19",
+              "contributionCount": 14,
+              "contributionLevel": "FOURTH_QUARTILE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-12-20",
+              "contributionCount": 1,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-21",
+              "contributionCount": 1,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-22",
+              "contributionCount": 1,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-23",
+              "contributionCount": 1,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-24",
+              "contributionCount": 2,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-25",
+              "contributionCount": 2,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-26",
+              "contributionCount": 3,
+              "contributionLevel": "FIRST_QUARTILE"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-12-27",
+              "contributionCount": 1,
+              "contributionLevel": "FIRST_QUARTILE"
+            },
+            {
+              "date": "2026-12-28",
+              "contributionCount": 10,
+              "contributionLevel": "THIRD_QUARTILE"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "star_history": {
+    "by_repo": {
+      "TiebaFrosted": [
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-11",
+        "2026-12-11",
+        "2026-12-11",
+        "2026-12-11",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-15",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-17",
+        "2026-12-17",
+        "2026-12-17",
+        "2026-12-17",
+        "2026-12-17",
+        "2026-12-17",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-18",
+        "2026-12-18",
+        "2026-12-18",
+        "2026-12-18",
+        "2026-12-18",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28"
+      ],
+      "hobo": [
+        "2026-11-23",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-24",
+        "2026-11-24",
+        "2026-11-24",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-11",
+        "2026-12-11",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-13",
+        "2026-12-13",
+        "2026-12-13",
+        "2026-12-13",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-15",
+        "2026-12-15",
+        "2026-12-15",
+        "2026-12-15",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-17",
+        "2026-12-17",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-18",
+        "2026-12-18",
+        "2026-12-18",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-28"
+      ],
+      "bifu": [
+        "2026-11-21",
+        "2026-11-23",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-27",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-13",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-27"
+      ],
+      "Fotext": [
+        "2026-12-18",
+        "2026-12-20",
+        "2026-12-22"
+      ],
+      "tubatoolsPlugin": [
+        "2026-11-26"
+      ]
+    },
+    "daily_counts": {
+      "2026-11-21": 2,
+      "2026-11-22": 2,
+      "2026-11-23": 5,
+      "2026-11-24": 6,
+      "2026-11-25": 21,
+      "2026-11-26": 120,
+      "2026-11-27": 77,
+      "2026-11-28": 17,
+      "2026-11-29": 51,
+      "2026-11-30": 29,
+      "2026-12-01": 24,
+      "2026-12-02": 24,
+      "2026-12-03": 26,
+      "2026-12-04": 21,
+      "2026-12-05": 17,
+      "2026-12-06": 47,
+      "2026-12-07": 18,
+      "2026-12-08": 20,
+      "2026-12-09": 17,
+      "2026-12-10": 14,
+      "2026-12-11": 12,
+      "2026-12-12": 16,
+      "2026-12-13": 11,
+      "2026-12-14": 22,
+      "2026-12-15": 10,
+      "2026-12-16": 16,
+      "2026-12-17": 13,
+      "2026-12-18": 14,
+      "2026-12-19": 27,
+      "2026-12-20": 33,
+      "2026-12-21": 13,
+      "2026-12-22": 27,
+      "2026-12-23": 37,
+      "2026-12-24": 23,
+      "2026-12-25": 28,
+      "2026-12-26": 23,
+      "2026-12-27": 16,
+      "2026-12-28": 18
+    }
+  },
+  "profile": {
+    "login": "ashshay",
+    "followers": 65,
+    "following": 0,
+    "bio_zh": "兴趣使然的土木工程师",
+    "bio_en": "A civil engineer coding for fun."
+  }
+}
