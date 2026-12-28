@@ -172,7 +172,7 @@ def hex_rgba(hex_color: str, alpha: str | float) -> str:
 # ---------------- Live GitHub Fetcher ----------------
 
 def _http_json(url: str, accept: str = "application/vnd.github+json", method: str = "GET", body: dict | None = None) -> Any:
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    token = os.environ.get("GH_STATS_TOKEN") or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     headers = {
         "Accept": accept,
         "User-Agent": "ashshay-profile-renderer",
@@ -189,7 +189,7 @@ def _http_json(url: str, accept: str = "application/vnd.github+json", method: st
 
 
 def _api_get_json(path: str, accept: str = "application/vnd.github+json") -> Any:
-    if os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN"):
+    if os.environ.get("GH_STATS_TOKEN") or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN"):
         return _http_json(f"https://api.github.com/{path.lstrip('/')}", accept=accept)
     p = subprocess.run(
         ["gh", "api", "-H", f"Accept: {accept}", path],
@@ -198,6 +198,10 @@ def _api_get_json(path: str, accept: str = "application/vnd.github+json") -> Any
     if p.returncode != 0:
         raise RuntimeError(f"gh api {path} failed: {p.stderr.strip()}")
     return json.loads(p.stdout)
+
+
+def _today_cst() -> str:
+    return dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d")
 
 
 def fetch_live_data(fallback: dict[str, Any]) -> dict[str, Any]:
@@ -210,55 +214,99 @@ def fetch_live_data(fallback: dict[str, Any]) -> dict[str, Any]:
         followers = fallback.get("profile", {}).get("followers", 0)
         following = fallback.get("profile", {}).get("following", 0)
 
+    cached_by_repo: dict[str, list[str]] = fallback.get("star_history", {}).get("by_repo", {})
+    cached_repos: dict[str, Any] = fallback.get("repos", {})
+    today = _today_cst()
+
     repo_info: dict[str, Any] = {}
     star_by_repo: dict[str, list[str]] = {}
-    daily_counts: Counter[str] = Counter()
     lang_totals: Counter[str] = Counter()
+    stargazers_accessible = True
 
     for r in REPOS:
+        prev = cached_repos.get(r, {})
         info = _api_get_json(f"repos/{OWNER}/{r}")
-        rels = _api_get_json(f"repos/{OWNER}/{r}/releases?per_page=1")
-        tags = _api_get_json(f"repos/{OWNER}/{r}/tags?per_page=1")
-        langs = _api_get_json(f"repos/{OWNER}/{r}/languages") or {}
+        try:
+            rels = _api_get_json(f"repos/{OWNER}/{r}/releases?per_page=1")
+        except Exception as exc:
+            print(f"[warn] releases fetch failed for {r}: {exc}")
+            rels = []
+        try:
+            tags = _api_get_json(f"repos/{OWNER}/{r}/tags?per_page=1")
+        except Exception as exc:
+            print(f"[warn] tags fetch failed for {r}: {exc}")
+            tags = []
+        try:
+            langs = _api_get_json(f"repos/{OWNER}/{r}/languages") or {}
+        except Exception as exc:
+            print(f"[warn] languages fetch failed for {r}: {exc}")
+            langs = prev.get("languages", {})
         for k, v in langs.items():
             lang_totals[k] += int(v)
 
-        # Fetch all stargazer timestamps (paginated, 100/page)
-        dates: list[str] = []
-        page = 1
-        while page <= 200:
-            chunk = _api_get_json(
-                f"repos/{OWNER}/{r}/stargazers?per_page=100&page={page}",
-                accept="application/vnd.github.star+json",
-            )
-            if not chunk:
-                break
-            for row in chunk:
-                ts = row.get("starred_at")
-                if ts:
-                    d = ts[:10]
-                    dates.append(d)
-                    daily_counts[d] += 1
-            if len(chunk) < 100:
-                break
-            page += 1
-        dates.sort()
+        live_stars = int(info.get("stargazers_count", prev.get("stars", 0)))
+
+        # Try full stargazers timestamps (requires user PAT / GH_STATS_TOKEN);
+        # on 401/403 from repo-scoped GITHUB_TOKEN, reconcile deltas onto cached history.
+        dates: list[str] | None = None
+        if stargazers_accessible:
+            try:
+                fetched: list[str] = []
+                page = 1
+                while page <= 200:
+                    chunk = _api_get_json(
+                        f"repos/{OWNER}/{r}/stargazers?per_page=100&page={page}",
+                        accept="application/vnd.github.star+json",
+                    )
+                    if not chunk:
+                        break
+                    for row in chunk:
+                        ts = row.get("starred_at")
+                        if ts:
+                            fetched.append(ts[:10])
+                    if len(chunk) < 100:
+                        break
+                    page += 1
+                fetched.sort()
+                dates = fetched
+            except urllib.error.HTTPError as exc:
+                if exc.code in (401, 403):
+                    print(f"[info] /stargazers restricted (HTTP {exc.code}); using incremental cache sync.")
+                    stargazers_accessible = False
+                else:
+                    print(f"[warn] /stargazers failed for {r}: {exc}")
+            except Exception as exc:
+                print(f"[warn] /stargazers failed for {r}: {exc}")
+
+        if dates is None:
+            dates = list(cached_by_repo.get(r, []))
+            delta = live_stars - len(dates)
+            if delta > 0:
+                dates.extend([today] * delta)
+            elif delta < 0:
+                dates = dates[:live_stars]
+            dates.sort()
         star_by_repo[r] = dates
 
         repo_info[r] = {
-            "stars": int(info.get("stargazers_count", len(dates))),
-            "forks": int(info.get("forks_count", 0)),
-            "issues": int(info.get("open_issues_count", 0)),
-            "license": (info.get("license") or {}).get("spdx_id"),
-            "desc": info.get("description") or "",
-            "homepage": info.get("homepage") or "",
-            "language": info.get("language") or "",
-            "pushed_at": info.get("pushed_at") or "",
-            "latest_release": rels[0].get("tag_name") if rels else None,
-            "latest_release_date": (rels[0].get("published_at") or "")[:10] if rels else None,
-            "latest_tag": tags[0].get("name") if tags else None,
+            "stars": live_stars,
+            "forks": int(info.get("forks_count", prev.get("forks", 0))),
+            "issues": int(info.get("open_issues_count", prev.get("issues", 0))),
+            "license": (info.get("license") or {}).get("spdx_id") or prev.get("license"),
+            "desc": info.get("description") or prev.get("desc", ""),
+            "homepage": info.get("homepage") or prev.get("homepage", ""),
+            "language": info.get("language") or prev.get("language", ""),
+            "pushed_at": info.get("pushed_at") or prev.get("pushed_at", ""),
+            "latest_release": rels[0].get("tag_name") if rels else prev.get("latest_release"),
+            "latest_release_date": (rels[0].get("published_at") or "")[:10] if rels else prev.get("latest_release_date"),
+            "latest_tag": tags[0].get("name") if tags else prev.get("latest_tag"),
             "languages": langs,
         }
+
+    daily_counts: Counter[str] = Counter()
+    for dates in star_by_repo.values():
+        for d in dates:
+            daily_counts[d] += 1
 
     # Contributions via GraphQL (fallback gracefully if token lacks scope)
     contributions = fallback.get("contributions", {})
@@ -279,7 +327,7 @@ def fetch_live_data(fallback: dict[str, Any]) -> dict[str, Any]:
             }
           }
         }"""
-        if os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN"):
+        if os.environ.get("GH_STATS_TOKEN") or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN"):
             gql = _http_json(
                 "https://api.github.com/graphql",
                 method="POST",

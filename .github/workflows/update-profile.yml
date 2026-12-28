@@ -23,12 +23,13 @@ jobs:
       - name: Fetch live GitHub stats & render SVGs
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
         run: python scripts/render_bento.py --fetch
 
       - name: Commit updated SVGs if changed
         run: |
-          if git diff --quiet -- assets/generated data/profile_cache.json; then
-            echo "No changes to commit."
+          if git diff --quiet -- assets/generated; then
+            echo "No SVG changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
