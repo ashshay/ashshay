@@ -100,7 +100,7 @@ APPS = [
     {
         "key": "hobo",
         "name": "Hobo",
-        "tag": "微博 · prism_ui",
+        "tag": "微博 · MD Glass",
         "desc": "Android & iOS 原生流畅，无开屏推广",
         "platform": "Android & iOS",
         "color": "#E6454E",
@@ -458,9 +458,16 @@ def nice_ceil(v: int) -> int:
 
 # ---------------- SVG Components ----------------
 
+# Vertical row gap baked inside viewBox bottom of rows 1-4.
+# Inside GitHub's single <p> (14px font, line-height 1.5), inline images add ~4px descender space,
+# so 8 SVG units (~7.5px) + ~4.5px ≈ 12px, matching the exact 12px measured horizontal gap on an 848px column.
+ROW_PAD_BOTTOM = 8
+
+
 def render_hero(data: dict[str, Any], theme_name: str) -> str:
     th = THEMES[theme_name]
     w, h = 900, 168
+    vh = h + ROW_PAD_BOTTOM
     total_stars = int(data["total_stars"])
     total_forks = int(data["total_forks"])
     followers = int(data.get("profile", {}).get("followers", 0))
@@ -474,7 +481,11 @@ def render_hero(data: dict[str, Any], theme_name: str) -> str:
     # Left tile: 560 x 168, gap: 14, Right tile: 326 x 168
     lw, rx, rw = 560, 574, 326
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="ashshay · {esc(BIO_ZH)} · {total_stars} Stars">
+    pill_text = "Flutter · MD Glass"
+    pill_w = round(text_width_px(pill_text, 12.0) + 32, 1)
+    pill_x = lw - 26 - pill_w
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{vh}" viewBox="0 0 {w} {vh}" role="img" aria-label="ashshay · {esc(BIO_ZH)} · {total_stars} Stars">
   <defs>
     <linearGradient id="heroWash-{theme_name}" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#1394F2" stop-opacity="{th['tint_alpha']}"/>
@@ -502,9 +513,9 @@ def render_hero(data: dict[str, Any], theme_name: str) -> str:
   <g font-family="{FONT_MONO}" font-size="12" fill="{th['fg_subtle']}">
     <text x="28" y="34">// github.com/ashshay</text>
   </g>
-  <rect x="404" y="18" width="130" height="24" rx="12" fill="{th['pill_bg']}" stroke="{th['pill_border']}" stroke-width="1"/>
-  <circle cx="418" cy="30" r="4" fill="#22c55e"/>
-  <text x="428" y="34" font-family="{FONT_SANS}" font-size="12" font-weight="500" fill="{th['fg_muted']}">Flutter · prism_ui</text>
+  <rect x="{pill_x:.1f}" y="18" width="{pill_w:.1f}" height="24" rx="12" fill="{th['pill_bg']}" stroke="{th['pill_border']}" stroke-width="1"/>
+  <circle cx="{pill_x + 14:.1f}" cy="30" r="4" fill="#22c55e"/>
+  <text x="{pill_x + 24:.1f}" y="34" font-family="{FONT_SANS}" font-size="12" font-weight="500" fill="{th['fg_muted']}">{pill_text}</text>
 
   <text x="28" y="84" font-family="{FONT_SANS}" font-size="38" font-weight="700" letter-spacing="-0.8" fill="{th['fg']}">ashshay</text>
 
@@ -530,6 +541,7 @@ def render_hero(data: dict[str, Any], theme_name: str) -> str:
 def render_star_curve(data: dict[str, Any], theme_name: str) -> str:
     th = THEMES[theme_name]
     w, h = 900, 300
+    vh = h + ROW_PAD_BOTTOM
     pad_l, pad_r, pad_t, pad_b = 58, 30, 68, 42
     plot_w = w - pad_l - pad_r
     plot_h = h - pad_t - pad_b
@@ -655,7 +667,7 @@ def render_star_curve(data: dict[str, Any], theme_name: str) -> str:
     # Subtitle with date span
     span_label = f"{date_list[0]} ~ {date_list[-1]} · 真实 starred_at 累计曲线（{total_days + 1} 天）"
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Star 增长曲线：{total_series[-1]} Stars">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{vh}" viewBox="0 0 {w} {vh}" role="img" aria-label="Star 增长曲线：{total_series[-1]} Stars">
   <defs>
     <linearGradient id="totalArea-{theme_name}" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#1394F2" stop-opacity="{th['area_top']}"/>
@@ -696,9 +708,10 @@ def render_star_curve(data: dict[str, Any], theme_name: str) -> str:
 
 
 def render_app_card(app: dict[str, Any], repo: dict[str, Any], theme_name: str, side: str) -> str:
-    """Render one half-width clickable Bento card (450 x 148) with 7px inner gutter baked in."""
+    """Render one half-width clickable Bento card (450 x 148 + bottom gap) with 7px inner gutter baked in."""
     th = THEMES[theme_name]
     w, h = 450, 148
+    vh = h + ROW_PAD_BOTTOM
     pad_l = 0 if side == "left" else 7
     pad_r = 7 if side == "left" else 0
     cw = w - pad_l - pad_r
@@ -730,7 +743,7 @@ def render_app_card(app: dict[str, Any], repo: dict[str, Any], theme_name: str, 
     star_pill_w = 56 + (len(str(stars)) - 1) * 7.5
     ver_pill_w = max(56, 18 + len(ver) * 7.6)
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(app['name'])} - {esc(app['tag'])} - {stars} Stars">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{vh}" viewBox="0 0 {w} {vh}" role="img" aria-label="{esc(app['name'])} - {esc(app['tag'])} - {stars} Stars">
   <defs>
     <linearGradient id="wash-{key}-{theme_name}" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="{color}" stop-opacity="0"/>
@@ -850,7 +863,7 @@ def render_bottom_row(data: dict[str, Any], theme_name: str) -> str:
     <text x="{t1x + 240}" y="72" font-family="{FONT_SANS}" font-size="26" font-weight="700" fill="{th['fg']}">2</text>
     <text x="{t1x + 240}" y="93" font-family="{FONT_SANS}" font-size="12" fill="{th['fg_muted']}">手机 / 平板</text>
   </g>
-  <text x="{t1x + 22}" y="121" font-family="{FONT_SANS}" font-size="12" fill="{th['fg_subtle']}">致谢 TiebaLite · Zhihu++ · Cobo · prism_ui</text>
+  <text x="{t1x + 22}" y="121" font-family="{FONT_SANS}" font-size="12" fill="{th['fg_subtle']}">致谢 TiebaLite · Zhihu++ · Cobo · MD Glass</text>
 
   <!-- Tile 2: Tech Stack -->
   <rect x="{t2x + 0.5}" y="0.5" width="{t2w - 1}" height="{h - 1}" rx="20" fill="{th['card_bg']}" stroke="{th['border']}" stroke-width="1"/>

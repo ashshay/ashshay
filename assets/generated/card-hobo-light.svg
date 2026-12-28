@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="450" height="148" viewBox="0 0 450 148" role="img" aria-label="Hobo - 微博 · prism_ui - 309 Stars">
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="156" viewBox="0 0 450 156" role="img" aria-label="Hobo - 微博 · MD Glass - 309 Stars">
   <defs>
     <linearGradient id="wash-hobo-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#E6454E" stop-opacity="0"/>
@@ -25,7 +25,7 @@
 
   <!-- Title & Subtitle -->
   <text x="97" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#0f172a">Hobo</text>
-  <text x="97" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="500" fill="#475569">微博 · prism_ui</text>
+  <text x="97" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="500" fill="#475569">微博 · MD Glass</text>
 
   <!-- Star Pill -->
   <rect x="359.0" y="22" width="71.0" height="26" rx="13" fill="rgba(230,69,78,0.14)" stroke="rgba(230,69,78,0.28)" stroke-width="1"/>
