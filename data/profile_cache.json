@@ -1,14 +1,14 @@
 {
-  "total_stars": 925,
-  "total_forks": 20,
+  "total_stars": 934,
+  "total_forks": 21,
   "max_streak": 14,
-  "active_streak": 10,
+  "active_streak": 11,
   "lang_totals": {
-    "Dart": 18311301,
-    "Kotlin": 248027,
+    "Dart": 18682093,
+    "Kotlin": 251225,
     "C++": 65295,
     "GLSL": 133001,
-    "Swift": 114438,
+    "Swift": 116716,
     "CMake": 28556,
     "Python": 39892,
     "C": 6952,
@@ -18,9 +18,9 @@
   },
   "repos": {
     "TiebaFrosted": {
-      "stars": 512,
+      "stars": 515,
       "forks": 14,
-      "issues": 10,
+      "issues": 12,
       "license": "GPL-3.0",
       "desc": "贴吧客户端，prism_ui 液态玻璃设计语言，Flutter 实现。TiebaLite 的 Flutter 重写版。",
       "homepage": "https://ashshay.github.io/TiebaFrosted/",
@@ -43,19 +43,19 @@
       }
     },
     "hobo": {
-      "stars": 313,
+      "stars": 319,
       "forks": 6,
-      "issues": 6,
+      "issues": 22,
       "license": "GPL-3.0",
       "desc": "Hobo — 微博客户端，prism_ui 设计语言，Flutter 实现",
       "homepage": "https://ashshay.github.io/hobo/",
       "language": "Dart",
-      "pushed_at": "2026-12-28T09:58:53Z",
-      "latest_release": "v2.1.1",
-      "latest_release_date": "2026-12-28",
-      "latest_tag": "v2.1.1",
+      "pushed_at": "2026-12-29T02:17:10Z",
+      "latest_release": "v2.1.2",
+      "latest_release_date": "2026-12-29",
+      "latest_tag": "v2.1.2",
       "languages": {
-        "Dart": 5186956,
+        "Dart": 5370098,
         "Kotlin": 124686,
         "Swift": 44917,
         "GLSL": 33770,
@@ -69,20 +69,20 @@
     },
     "bifu": {
       "stars": 96,
-      "forks": 0,
-      "issues": 4,
+      "forks": 1,
+      "issues": 6,
       "license": "AGPL-3.0",
       "desc": "Bifu — 知乎 zhihu MD3 液态玻璃双主题客户端",
       "homepage": "https://ashshay.github.io/bifu/",
       "language": "Dart",
-      "pushed_at": "2026-12-28T15:25:45Z",
-      "latest_release": "v2.1.1",
-      "latest_release_date": "2026-12-28",
-      "latest_tag": "v2.1.1",
+      "pushed_at": "2026-12-29T02:58:09Z",
+      "latest_release": "v2.1.2",
+      "latest_release_date": "2026-12-29",
+      "latest_tag": "v2.1.2",
       "languages": {
-        "Dart": 4028521,
-        "Kotlin": 53608,
-        "Swift": 38367,
+        "Dart": 4216171,
+        "Kotlin": 56806,
+        "Swift": 40645,
         "GLSL": 33077,
         "C++": 9047,
         "CMake": 3985,
@@ -134,12 +134,12 @@
     }
   },
   "contributions": {
-    "totalCommitContributions": 163,
+    "totalCommitContributions": 165,
     "restrictedContributionsCount": 0,
     "totalPullRequestContributions": 2,
     "totalIssueContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 171,
+      "totalContributions": 173,
       "weeks": [
         {
           "contributionDays": [
@@ -2183,8 +2183,8 @@
             },
             {
               "date": "2026-12-29",
-              "contributionCount": 0,
-              "contributionLevel": "NONE"
+              "contributionCount": 2,
+              "contributionLevel": "SECOND_QUARTILE"
             }
           ]
         }
@@ -2705,6 +2705,9 @@
         "2026-12-28",
         "2026-12-28",
         "2026-12-28",
+        "2026-12-29",
+        "2026-12-29",
+        "2026-12-29",
         "2026-12-29"
       ],
       "hobo": [
@@ -3020,6 +3023,12 @@
         "2026-12-29",
         "2026-12-29",
         "2026-12-29",
+        "2026-12-29",
+        "2026-12-29",
+        "2026-12-29",
+        "2026-12-29",
+        "2026-12-29",
+        "2026-12-29",
         "2026-12-29"
       ],
       "bifu": [
@@ -3168,15 +3177,15 @@
       "2026-12-26": 23,
       "2026-12-27": 16,
       "2026-12-28": 19,
-      "2026-12-29": 7
+      "2026-12-29": 16
     }
   },
   "profile": {
     "login": "ashshay",
-    "followers": 66,
+    "followers": 67,
     "following": 0,
     "bio_zh": "兴趣使然的土木工程师",
     "bio_en": "A civil engineer coding for fun."
   },
-  "updated_at": "2026-12-29 09:52 CST"
+  "updated_at": "2026-12-29 22:59 CST"
 }
