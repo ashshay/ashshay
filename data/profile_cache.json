@@ -1,37 +1,37 @@
 {
-  "total_stars": 918,
+  "total_stars": 925,
   "total_forks": 20,
   "max_streak": 14,
   "active_streak": 10,
   "lang_totals": {
-    "Dart": 17366670,
-    "Kotlin": 223819,
+    "Dart": 18311301,
+    "Kotlin": 248027,
     "C++": 65295,
     "GLSL": 133001,
-    "Swift": 78553,
+    "Swift": 114438,
     "CMake": 28556,
     "Python": 39892,
     "C": 6952,
     "Ruby": 3423,
-    "Objective-C": 77,
+    "Objective-C": 115,
     "YARA": 3641
   },
   "repos": {
     "TiebaFrosted": {
-      "stars": 511,
+      "stars": 512,
       "forks": 14,
       "issues": 10,
       "license": "GPL-3.0",
       "desc": "贴吧客户端，prism_ui 液态玻璃设计语言，Flutter 实现。TiebaLite 的 Flutter 重写版。",
       "homepage": "https://ashshay.github.io/TiebaFrosted/",
       "language": "Dart",
-      "pushed_at": "2026-12-28T13:30:04Z",
+      "pushed_at": "2026-12-28T15:33:37Z",
       "latest_release": "v2.0.4",
       "latest_release_date": "2026-12-28",
       "latest_tag": "v2.0.4",
       "languages": {
-        "Dart": 5257776,
-        "Kotlin": 58894,
+        "Dart": 5457277,
+        "Kotlin": 61614,
         "C++": 37857,
         "GLSL": 33077,
         "Swift": 28672,
@@ -43,7 +43,7 @@
       }
     },
     "hobo": {
-      "stars": 309,
+      "stars": 313,
       "forks": 6,
       "issues": 6,
       "license": "GPL-3.0",
@@ -68,27 +68,28 @@
       }
     },
     "bifu": {
-      "stars": 94,
+      "stars": 96,
       "forks": 0,
-      "issues": 2,
+      "issues": 4,
       "license": "AGPL-3.0",
-      "desc": "Bifu — 基于 Zhihu++ 协议与 prism_ui 设计语言的 Flutter 知乎客户端",
+      "desc": "Bifu — 知乎 zhihu MD3 液态玻璃双主题客户端",
       "homepage": "https://ashshay.github.io/bifu/",
       "language": "Dart",
-      "pushed_at": "2026-12-25T14:07:54Z",
-      "latest_release": "v2.0.0",
-      "latest_release_date": "2026-12-25",
-      "latest_tag": "v2.0.0",
+      "pushed_at": "2026-12-28T15:25:45Z",
+      "latest_release": "v2.1.1",
+      "latest_release_date": "2026-12-28",
+      "latest_tag": "v2.1.1",
       "languages": {
-        "Dart": 3283391,
+        "Dart": 4028521,
+        "Kotlin": 53608,
+        "Swift": 38367,
         "GLSL": 33077,
-        "Kotlin": 32120,
         "C++": 9047,
         "CMake": 3985,
-        "Swift": 2482,
         "Python": 1822,
         "C": 1539,
-        "Ruby": 852
+        "Ruby": 852,
+        "Objective-C": 38
       }
     },
     "Fotext": {
@@ -133,12 +134,12 @@
     }
   },
   "contributions": {
-    "totalCommitContributions": 154,
+    "totalCommitContributions": 163,
     "restrictedContributionsCount": 0,
     "totalPullRequestContributions": 2,
     "totalIssueContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 162,
+      "totalContributions": 171,
       "weeks": [
         {
           "contributionDays": [
@@ -1510,7 +1511,7 @@
             {
               "date": "2026-08-30",
               "contributionCount": 4,
-              "contributionLevel": "SECOND_QUARTILE"
+              "contributionLevel": "THIRD_QUARTILE"
             },
             {
               "date": "2026-08-31",
@@ -1983,32 +1984,32 @@
             {
               "date": "2026-11-23",
               "contributionCount": 5,
-              "contributionLevel": "SECOND_QUARTILE"
+              "contributionLevel": "THIRD_QUARTILE"
             },
             {
               "date": "2026-11-24",
               "contributionCount": 7,
-              "contributionLevel": "THIRD_QUARTILE"
+              "contributionLevel": "FOURTH_QUARTILE"
             },
             {
               "date": "2026-11-25",
               "contributionCount": 2,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-11-26",
               "contributionCount": 6,
-              "contributionLevel": "SECOND_QUARTILE"
+              "contributionLevel": "FOURTH_QUARTILE"
             },
             {
               "date": "2026-11-27",
               "contributionCount": 3,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-11-28",
               "contributionCount": 3,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             }
           ]
         },
@@ -2017,22 +2018,22 @@
             {
               "date": "2026-11-29",
               "contributionCount": 9,
-              "contributionLevel": "THIRD_QUARTILE"
+              "contributionLevel": "FOURTH_QUARTILE"
             },
             {
               "date": "2026-11-30",
               "contributionCount": 3,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-01",
               "contributionCount": 3,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-02",
               "contributionCount": 7,
-              "contributionLevel": "THIRD_QUARTILE"
+              "contributionLevel": "FOURTH_QUARTILE"
             },
             {
               "date": "2026-12-03",
@@ -2047,7 +2048,7 @@
             {
               "date": "2026-12-05",
               "contributionCount": 2,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             }
           ]
         },
@@ -2056,12 +2057,12 @@
             {
               "date": "2026-12-06",
               "contributionCount": 7,
-              "contributionLevel": "THIRD_QUARTILE"
+              "contributionLevel": "FOURTH_QUARTILE"
             },
             {
               "date": "2026-12-07",
               "contributionCount": 2,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-08",
@@ -2071,12 +2072,12 @@
             {
               "date": "2026-12-09",
               "contributionCount": 2,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-10",
               "contributionCount": 3,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-11",
@@ -2095,17 +2096,17 @@
             {
               "date": "2026-12-13",
               "contributionCount": 3,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-14",
               "contributionCount": 5,
-              "contributionLevel": "SECOND_QUARTILE"
+              "contributionLevel": "THIRD_QUARTILE"
             },
             {
               "date": "2026-12-15",
               "contributionCount": 2,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-16",
@@ -2115,7 +2116,7 @@
             {
               "date": "2026-12-17",
               "contributionCount": 2,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-18",
@@ -2133,8 +2134,8 @@
           "contributionDays": [
             {
               "date": "2026-12-20",
-              "contributionCount": 1,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionCount": 2,
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-21",
@@ -2154,17 +2155,17 @@
             {
               "date": "2026-12-24",
               "contributionCount": 2,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-25",
-              "contributionCount": 2,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionCount": 3,
+              "contributionLevel": "SECOND_QUARTILE"
             },
             {
               "date": "2026-12-26",
               "contributionCount": 3,
-              "contributionLevel": "FIRST_QUARTILE"
+              "contributionLevel": "SECOND_QUARTILE"
             }
           ]
         },
@@ -2177,8 +2178,13 @@
             },
             {
               "date": "2026-12-28",
-              "contributionCount": 13,
+              "contributionCount": 20,
               "contributionLevel": "FOURTH_QUARTILE"
+            },
+            {
+              "date": "2026-12-29",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
             }
           ]
         }
@@ -2698,7 +2704,8 @@
         "2026-12-28",
         "2026-12-28",
         "2026-12-28",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "hobo": [
         "2026-11-23",
@@ -3009,7 +3016,11 @@
         "2026-12-28",
         "2026-12-28",
         "2026-12-28",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-29",
+        "2026-12-29",
+        "2026-12-29"
       ],
       "bifu": [
         "2026-11-21",
@@ -3105,7 +3116,9 @@
         "2026-12-25",
         "2026-12-25",
         "2026-12-25",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-29"
       ],
       "Fotext": [
         "2026-12-18",
@@ -3154,15 +3167,16 @@
       "2026-12-25": 28,
       "2026-12-26": 23,
       "2026-12-27": 16,
-      "2026-12-28": 19
+      "2026-12-28": 19,
+      "2026-12-29": 7
     }
   },
   "profile": {
     "login": "ashshay",
-    "followers": 65,
+    "followers": 66,
     "following": 0,
     "bio_zh": "兴趣使然的土木工程师",
     "bio_en": "A civil engineer coding for fun."
   },
-  "updated_at": "2026-12-28 22:07 CST"
+  "updated_at": "2026-12-29 09:52 CST"
 }
