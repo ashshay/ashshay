@@ -36,7 +36,7 @@
 
   <!-- Bottom Meta Pills -->
   <rect x="22" y="114" width="63.6" height="22" rx="11" fill="#1e2633" stroke="#2d3a4f" stroke-width="1"/>
-  <text x="53.8" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#f1f5f9">v2.1.2</text>
+  <text x="53.8" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#f1f5f9">v2.1.3</text>
 
   <text x="95.6" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#7c8ea6">Android · ashshay.github.io/bifu</text>
   
