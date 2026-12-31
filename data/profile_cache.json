@@ -1,5 +1,5 @@
 {
-  "total_stars": 954,
+  "total_stars": 966,
   "total_forks": 22,
   "max_streak": 14,
   "active_streak": 12,
@@ -18,7 +18,7 @@
   },
   "repos": {
     "TiebaFrosted": {
-      "stars": 522,
+      "stars": 526,
       "forks": 15,
       "issues": 8,
       "license": "GPL-3.0",
@@ -43,9 +43,9 @@
       }
     },
     "hobo": {
-      "stars": 332,
+      "stars": 337,
       "forks": 6,
-      "issues": 8,
+      "issues": 9,
       "license": "GPL-3.0",
       "desc": "Hobo — 微博客户端，prism_ui 设计语言，Flutter 实现",
       "homepage": "https://ashshay.github.io/hobo/",
@@ -68,9 +68,9 @@
       }
     },
     "bifu": {
-      "stars": 96,
+      "stars": 99,
       "forks": 1,
-      "issues": 7,
+      "issues": 3,
       "license": "AGPL-3.0",
       "desc": "Bifu — 知乎 zhihu MD3 液态玻璃双主题客户端",
       "homepage": "https://ashshay.github.io/bifu/",
@@ -2190,6 +2190,11 @@
               "date": "2026-12-30",
               "contributionCount": 5,
               "contributionLevel": "THIRD_QUARTILE"
+            },
+            {
+              "date": "2026-12-31",
+              "contributionCount": 0,
+              "contributionLevel": "NONE"
             }
           ]
         }
@@ -2720,6 +2725,10 @@
         "2026-12-31",
         "2026-12-31",
         "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
         "2026-12-31"
       ],
       "hobo": [
@@ -3054,6 +3063,11 @@
         "2026-12-31",
         "2026-12-31",
         "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
         "2026-12-31"
       ],
       "bifu": [
@@ -3152,7 +3166,10 @@
         "2026-12-25",
         "2026-12-27",
         "2026-12-29",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-31",
+        "2026-12-31",
+        "2026-12-31"
       ],
       "Fotext": [
         "2026-12-18",
@@ -3204,7 +3221,7 @@
       "2026-12-28": 19,
       "2026-12-29": 16,
       "2026-12-30": 9,
-      "2026-12-31": 11
+      "2026-12-31": 23
     }
   },
   "profile": {
@@ -3214,5 +3231,5 @@
     "bio_zh": "兴趣使然的土木工程师",
     "bio_en": "A civil engineer coding for fun."
   },
-  "updated_at": "2026-12-31 03:29 CST"
+  "updated_at": "2026-12-31 14:17 CST"
 }
