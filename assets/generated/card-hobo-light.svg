@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="450" height="156" viewBox="0 0 450 156" role="img" aria-label="Hobo - 微博 · MD Glass - 337 Stars">
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="156" viewBox="0 0 450 156" role="img" aria-label="Hobo - 微博 · MD Glass - 340 Stars">
   <defs>
     <linearGradient id="wash-hobo-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#E6454E" stop-opacity="0"/>
@@ -29,14 +29,14 @@
 
   <!-- Star Pill -->
   <rect x="359.0" y="22" width="71.0" height="26" rx="13" fill="rgba(230,69,78,0.14)" stroke="rgba(230,69,78,0.28)" stroke-width="1"/>
-  <text x="394.5" y="39" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#0f172a"><tspan fill="#E6454E">★</tspan> 337</text>
+  <text x="394.5" y="39" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#0f172a"><tspan fill="#E6454E">★</tspan> 340</text>
 
   <!-- Description -->
   <text x="29" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" fill="#475569">Android &amp; iOS 原生流畅，无开屏推广</text>
 
   <!-- Bottom Meta Pills -->
   <rect x="29" y="114" width="63.6" height="22" rx="11" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="60.8" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#0f172a">v2.1.3</text>
+  <text x="60.8" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#0f172a">v2.1.5</text>
 
   <text x="102.6" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#64748b">Android &amp; iOS · ashshay.github.io/hobo</text>
   

@@ -1,13 +1,13 @@
 {
-  "total_stars": 966,
-  "total_forks": 22,
+  "total_stars": 973,
+  "total_forks": 23,
   "max_streak": 14,
-  "active_streak": 12,
+  "active_streak": 13,
   "lang_totals": {
-    "Dart": 19207558,
-    "Kotlin": 255072,
+    "Dart": 19425279,
+    "Kotlin": 275068,
     "C++": 65295,
-    "Swift": 125652,
+    "Swift": 129528,
     "GLSL": 133001,
     "CMake": 28556,
     "Python": 39892,
@@ -18,22 +18,22 @@
   },
   "repos": {
     "TiebaFrosted": {
-      "stars": 526,
+      "stars": 528,
       "forks": 15,
-      "issues": 8,
+      "issues": 9,
       "license": "GPL-3.0",
       "desc": "贴吧客户端，prism_ui 液态玻璃设计语言，Flutter 实现。TiebaLite 的 Flutter 重写版。",
       "homepage": "https://ashshay.github.io/TiebaFrosted/",
       "language": "Dart",
-      "pushed_at": "2026-12-30T13:01:35Z",
-      "latest_release": "v2.1.0",
-      "latest_release_date": "2026-12-30",
-      "latest_tag": "v2.1.0",
+      "pushed_at": "2026-12-31T11:12:35Z",
+      "latest_release": "v2.1.1",
+      "latest_release_date": "2026-12-31",
+      "latest_tag": "v2.1.1",
       "languages": {
-        "Dart": 5592063,
-        "Kotlin": 62864,
+        "Dart": 5722593,
+        "Kotlin": 81358,
         "C++": 37857,
-        "Swift": 33311,
+        "Swift": 37187,
         "GLSL": 33077,
         "CMake": 16501,
         "Python": 4032,
@@ -43,20 +43,20 @@
       }
     },
     "hobo": {
-      "stars": 337,
-      "forks": 6,
-      "issues": 9,
+      "stars": 340,
+      "forks": 7,
+      "issues": 12,
       "license": "GPL-3.0",
       "desc": "Hobo — 微博客户端，prism_ui 设计语言，Flutter 实现",
       "homepage": "https://ashshay.github.io/hobo/",
       "language": "Dart",
-      "pushed_at": "2026-12-30T11:38:54Z",
-      "latest_release": "v2.1.3",
-      "latest_release_date": "2026-12-30",
-      "latest_tag": "v2.1.3",
+      "pushed_at": "2026-12-31T14:26:46Z",
+      "latest_release": "v2.1.5",
+      "latest_release_date": "2026-12-31",
+      "latest_tag": "v2.1.5",
       "languages": {
-        "Dart": 5574175,
-        "Kotlin": 125936,
+        "Dart": 5661366,
+        "Kotlin": 127438,
         "Swift": 44917,
         "GLSL": 33770,
         "C++": 9344,
@@ -68,9 +68,9 @@
       }
     },
     "bifu": {
-      "stars": 99,
+      "stars": 101,
       "forks": 1,
-      "issues": 3,
+      "issues": 4,
       "license": "AGPL-3.0",
       "desc": "Bifu — 知乎 zhihu MD3 液态玻璃双主题客户端",
       "homepage": "https://ashshay.github.io/bifu/",
@@ -134,12 +134,12 @@
     }
   },
   "contributions": {
-    "totalCommitContributions": 170,
+    "totalCommitContributions": 173,
     "restrictedContributionsCount": 0,
     "totalPullRequestContributions": 2,
     "totalIssueContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 178,
+      "totalContributions": 181,
       "weeks": [
         {
           "contributionDays": [
@@ -2193,8 +2193,8 @@
             },
             {
               "date": "2026-12-31",
-              "contributionCount": 0,
-              "contributionLevel": "NONE"
+              "contributionCount": 3,
+              "contributionLevel": "SECOND_QUARTILE"
             }
           ]
         }
@@ -2729,6 +2729,8 @@
         "2026-12-31",
         "2026-12-31",
         "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
         "2026-12-31"
       ],
       "hobo": [
@@ -3068,6 +3070,9 @@
         "2026-12-31",
         "2026-12-31",
         "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
         "2026-12-31"
       ],
       "bifu": [
@@ -3169,6 +3174,8 @@
         "2026-12-29",
         "2026-12-31",
         "2026-12-31",
+        "2026-12-31",
+        "2026-12-31",
         "2026-12-31"
       ],
       "Fotext": [
@@ -3221,7 +3228,7 @@
       "2026-12-28": 19,
       "2026-12-29": 16,
       "2026-12-30": 9,
-      "2026-12-31": 23
+      "2026-12-31": 30
     }
   },
   "profile": {
@@ -3231,5 +3238,5 @@
     "bio_zh": "兴趣使然的土木工程师",
     "bio_en": "A civil engineer coding for fun."
   },
-  "updated_at": "2026-12-31 14:17 CST"
+  "updated_at": "2026-12-31 22:41 CST"
 }
