@@ -1,10 +1,10 @@
 {
-  "total_stars": 1010,
+  "total_stars": 1017,
   "total_forks": 25,
   "max_streak": 14,
-  "active_streak": 13,
+  "active_streak": 1,
   "lang_totals": {
-    "Dart": 19750777,
+    "Dart": 20211431,
     "Kotlin": 275504,
     "C++": 65295,
     "Swift": 129528,
@@ -18,9 +18,9 @@
   },
   "repos": {
     "TiebaFrosted": {
-      "stars": 547,
+      "stars": 551,
       "forks": 16,
-      "issues": 10,
+      "issues": 11,
       "license": "GPL-3.0",
       "desc": "贴吧客户端，prism_ui 液态玻璃设计语言，Flutter 实现。TiebaLite 的 Flutter 重写版。",
       "homepage": "https://ashshay.github.io/TiebaFrosted/",
@@ -43,19 +43,19 @@
       }
     },
     "hobo": {
-      "stars": 354,
+      "stars": 357,
       "forks": 8,
-      "issues": 12,
+      "issues": 3,
       "license": "GPL-3.0",
       "desc": "Hobo — 微博客户端，prism_ui 设计语言，Flutter 实现",
       "homepage": "https://ashshay.github.io/hobo/",
       "language": "Dart",
-      "pushed_at": "2027-01-01T16:00:42Z",
-      "latest_release": "v2.1.5",
-      "latest_release_date": "2026-12-31",
-      "latest_tag": "v2.1.5",
+      "pushed_at": "2027-01-02T11:52:30Z",
+      "latest_release": "v2.1.6",
+      "latest_release_date": "2027-01-02",
+      "latest_tag": "v2.1.6",
       "languages": {
-        "Dart": 5841194,
+        "Dart": 6301848,
         "Kotlin": 127874,
         "Swift": 44917,
         "GLSL": 33770,
@@ -134,12 +134,12 @@
     }
   },
   "contributions": {
-    "totalCommitContributions": 174,
+    "totalCommitContributions": 175,
     "restrictedContributionsCount": 0,
     "totalPullRequestContributions": 2,
     "totalIssueContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 182,
+      "totalContributions": 183,
       "weeks": [
         {
           "contributionDays": [
@@ -2203,8 +2203,8 @@
             },
             {
               "date": "2027-01-02",
-              "contributionCount": 0,
-              "contributionLevel": "NONE"
+              "contributionCount": 1,
+              "contributionLevel": "FIRST_QUARTILE"
             }
           ]
         }
@@ -2760,6 +2760,10 @@
         "2027-01-02",
         "2027-01-02",
         "2027-01-02",
+        "2027-01-02",
+        "2027-01-02",
+        "2027-01-02",
+        "2027-01-02",
         "2027-01-02"
       ],
       "hobo": [
@@ -3116,6 +3120,9 @@
         "2027-01-02",
         "2027-01-02",
         "2027-01-02",
+        "2027-01-02",
+        "2027-01-02",
+        "2027-01-02",
         "2027-01-02"
       ],
       "bifu": [
@@ -3277,7 +3284,7 @@
       "2026-12-30": 9,
       "2026-12-31": 30,
       "2027-01-01": 14,
-      "2027-01-02": 23
+      "2027-01-02": 30
     }
   },
   "profile": {
@@ -3287,5 +3294,5 @@
     "bio_zh": "兴趣使然的土木工程师",
     "bio_en": "A civil engineer coding for fun."
   },
-  "updated_at": "2027-01-02 14:07 CST"
+  "updated_at": "2027-01-02 21:40 CST"
 }
